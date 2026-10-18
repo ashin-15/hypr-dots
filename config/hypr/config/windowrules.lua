@@ -51,6 +51,7 @@ hl.window_rule({
 local terminals = "^(kitty|ghostty|[Kk]onsole|Alacritty|gnome-terminal|xfce[0-9]?-terminal)$"
 
 hl.window_rule({ match = { class = "^(brave-browser|zen)$" }, opacity = "1.0 override" })
+hl.window_rule({ match = { class = "^(org.pwmt.zathura)$" }, opacity = "1.0 override" })
 hl.window_rule({ match = { class = terminals }, opacity = "1.0 override" }) -- override opacity in favor of terminal settings for opacity
 hl.window_rule({
 	match = { class = "^(mpv|org.kde.haruna|.*plex.*|org\\.kde\\.gwenview|.*vlc.*)$" },
@@ -113,20 +114,20 @@ hl.window_rule({
 -- BEGIN Noctalia v5 integration (migration)
 -- Native v5 Settings window.
 hl.window_rule({
-    match = { class = "dev.noctalia.Noctalia" },
-    float = true,
-    size = { 1080, 920 },
+	match = { class = "dev.noctalia.Noctalia" },
+	float = true,
+	size = { 1080, 920 },
 })
 
 -- Native v5 layer namespaces; keep compositor animations from conflicting.
 hl.layer_rule({
-    name = "noctalia",
-    match = {
-        namespace = "^noctalia-(bar-.+|notification|dock|panel|attached-panel|osd|window-switcher)$",
-    },
-    no_anim = true,
-    ignore_alpha = 0.5,
-    blur = true,
-    blur_popups = true,
+	name = "noctalia",
+	match = {
+		namespace = "^noctalia-(bar-.+|notification|dock|panel|attached-panel|osd|window-switcher)$",
+	},
+	no_anim = true,
+	ignore_alpha = 0.5,
+	blur = true,
+	blur_popups = true,
 })
 -- END Noctalia v5 integration (migration)

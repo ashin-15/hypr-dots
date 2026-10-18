@@ -10,7 +10,6 @@ hl.bind(mainMod .. " + Escape", hl.dsp.exec_cmd("hyprctl kill"))
 hl.bind(mainMod .. " + Q", hl.dsp.window.close())
 hl.bind(mainMod .. " + ALT + Space", hl.dsp.window.float({ action = "toggle" }))
 hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen())
-hl.bind(mainMod .. " + M", hl.dsp.layout("togglesplit"))
 hl.bind("CTRL + SHIFT + L", hl.dsp.exec_cmd(noctCall .. "session lock-and-suspend"))
 
 -- Change focus
