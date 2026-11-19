@@ -67,6 +67,9 @@ export PATH
 alias ls='exa --icons -l'
 alias update='cp -r ~/.config/{hypr,alacritty,kitty,gtk-3.0,nvim,zathura} ~/Repos/hypr-dots/config/ && cp ~/{.zshrc,.zshenv} ~/Repos/hypr-dots/ && cp -r ~/.agents ~/Repos/hypr-dots/'
 
+# for toggling battery conservation
+alias batmode='~/.local/bin/bat-mode'
+
 # Tool-specific setup
 [ -s "/home/ashin/.bun/_bun" ] && source "/home/ashin/.bun/_bun"
 

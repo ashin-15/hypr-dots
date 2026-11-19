@@ -9,12 +9,12 @@ hl.window_rule({
 })
 
 hl.workspace_rule({
-	workspace = "1",
+	workspace = "2",
 	layout = "scrolling",
 })
 
 hl.workspace_rule({
-	workspace = "2",
+	workspace = "1",
 	layout = "dwindle",
 })
 

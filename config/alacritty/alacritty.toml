@@ -1,9 +1,12 @@
 [general]
+import = ["~/.config/alacritty/themes/noctalia.toml"]
 
 [window]
+padding = { x = 10, y = 10 }
 opacity = 0.8
 blur = true
 
 [font]
-normal = {family = "JetBrains Mono", style = "Regular"}
+size = 11.0
+normal = {family = "JetBrains Mono Nerd Font", style = "Regular"}
 offset = {y = -1}

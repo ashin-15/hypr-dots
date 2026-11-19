@@ -1,6 +1,14 @@
 hl.config({
+	render = {
+		cm_auto_hdr = 0,
+	},
+	animations = {
+		enabled = true,
+	},
 	general = {
-		layout = "scrolling",
+		layout = "dwindle",
+		gaps_in = 3,
+		gaps_out = 4,
 	},
 	dwindle = {
 		preserve_split = true,
