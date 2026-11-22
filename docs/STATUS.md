@@ -2,6 +2,9 @@
 
 Updated: 2026-10-16. Implementation approved; Devin and GRUB appearance excluded.
 
+The capture schedule was changed to 9 AM and 9 PM local time with a completion
+notification in November 2026. The observations below describe the earlier schedule.
+
 ## Implemented
 
 - Public bootstrap, capture, privacy/integrity audit, and rollback entry points.

@@ -106,7 +106,7 @@
     },
     {
       "name": "alsa-card-profiles",
-      "observed_version": "1:1.6.11-1",
+      "observed_version": "1:1.6.11-2",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -372,7 +372,7 @@
     },
     {
       "name": "bind",
-      "observed_version": "9.20.30-2.1",
+      "observed_version": "9.20.31-1.1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
@@ -449,14 +449,14 @@
     },
     {
       "name": "bpf",
-      "observed_version": "7.3.4-1",
+      "observed_version": "7.3.5-1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "brave-bin",
-      "observed_version": "1:1.99.57-1",
+      "observed_version": "1:1.100.58-1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
@@ -505,7 +505,7 @@
     },
     {
       "name": "bun",
-      "observed_version": "1.4.4-1",
+      "observed_version": "1.4.5-1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": true
@@ -533,7 +533,7 @@
     },
     {
       "name": "ca-certificates-mozilla",
-      "observed_version": "3.133-1.1",
+      "observed_version": "3.134-1.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -638,7 +638,7 @@
     },
     {
       "name": "cachyos-settings",
-      "observed_version": "1:1.4.4-1",
+      "observed_version": "1:1.4.5-1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
@@ -729,7 +729,7 @@
     },
     {
       "name": "chatgpt-bin",
-      "observed_version": "26.1111.21308-1",
+      "observed_version": "26.1117.41037-1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
@@ -757,7 +757,7 @@
     },
     {
       "name": "cinnamon-translations",
-      "observed_version": "6.8.0-1",
+      "observed_version": "6.8.1-1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
@@ -799,7 +799,7 @@
     },
     {
       "name": "claude-desktop",
-      "observed_version": "5.11492.5-1",
+      "observed_version": "5.11492.5-2",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
@@ -827,7 +827,7 @@
     },
     {
       "name": "cmake",
-      "observed_version": "4.5.0-1.1",
+      "observed_version": "4.5.1-1.1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
@@ -911,7 +911,7 @@
     },
     {
       "name": "cpupower",
-      "observed_version": "7.3.4-1",
+      "observed_version": "7.3.5-1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
@@ -939,7 +939,7 @@
     },
     {
       "name": "cursor-bin",
-      "observed_version": "3.30.14-1",
+      "observed_version": "3.31.11-1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
@@ -953,7 +953,7 @@
     },
     {
       "name": "dav1d",
-      "observed_version": "1.5.4-1.1",
+      "observed_version": "1.5.5-1.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -1079,7 +1079,7 @@
     },
     {
       "name": "discord",
-      "observed_version": "1:1.0.169-1",
+      "observed_version": "1:1.0.170-1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
@@ -1114,14 +1114,14 @@
     },
     {
       "name": "docker",
-      "observed_version": "1:29.9.3-1.1",
+      "observed_version": "1:29.10.0-1.1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "docker-compose",
-      "observed_version": "5.7.1-1.1",
+      "observed_version": "5.8.0-1.1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
@@ -1268,7 +1268,7 @@
     },
     {
       "name": "epic-games-launcher-bin",
-      "observed_version": "0.115.0-1",
+      "observed_version": "0.118.0-1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
@@ -1289,7 +1289,7 @@
     },
     {
       "name": "exfatprogs",
-      "observed_version": "1.4.4-1.1",
+      "observed_version": "1.4.5-1.1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
@@ -1366,7 +1366,7 @@
     },
     {
       "name": "ffmpeg",
-      "observed_version": "2:9.0.2-5",
+      "observed_version": "2:9.1-1.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -1450,7 +1450,7 @@
     },
     {
       "name": "flex",
-      "observed_version": "2.6.10-1.1",
+      "observed_version": "2.7.1-1.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -1478,7 +1478,7 @@
     },
     {
       "name": "fontconfig",
-      "observed_version": "2:2.18.3-2.1",
+      "observed_version": "2:2.18.4-1.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": true
@@ -1611,14 +1611,14 @@
     },
     {
       "name": "gdb",
-      "observed_version": "18.1-1.1",
+      "observed_version": "18.1-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "gdb-common",
-      "observed_version": "18.1-1.1",
+      "observed_version": "18.1-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -1634,13 +1634,6 @@
       "name": "gdk-pixbuf2",
       "observed_version": "2.44.8-1.1",
       "explicit": false,
-      "observed_foreign": false,
-      "runtime_required": false
-    },
-    {
-      "name": "gedit",
-      "observed_version": "51.0-1.1",
-      "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
     },
@@ -1702,7 +1695,7 @@
     },
     {
       "name": "github-cli",
-      "observed_version": "2.104.0-1",
+      "observed_version": "2.105.0-1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": true
@@ -1737,7 +1730,7 @@
     },
     {
       "name": "glibc",
-      "observed_version": "2.44+r50+g1848099f063e-3",
+      "observed_version": "2.44+r78+gfcfb867c58ab-1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -1772,7 +1765,7 @@
     },
     {
       "name": "glycin",
-      "observed_version": "2.2.6-1.1",
+      "observed_version": "2.2.6-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -1780,13 +1773,6 @@
     {
       "name": "gmp",
       "observed_version": "6.3.0-3.1",
-      "explicit": false,
-      "observed_foreign": false,
-      "runtime_required": false
-    },
-    {
-      "name": "gnome-calculator",
-      "observed_version": "51.1-1.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -1828,7 +1814,7 @@
     },
     {
       "name": "gnutls",
-      "observed_version": "3.8.13-3.1",
+      "observed_version": "3.8.14-1.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -1919,7 +1905,7 @@
     },
     {
       "name": "graphicsmagick",
-      "observed_version": "1.3.49-3.1",
+      "observed_version": "1.3.49-4.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -2016,13 +2002,6 @@
       "runtime_required": false
     },
     {
-      "name": "gspell",
-      "observed_version": "1.14.5-1.1",
-      "explicit": false,
-      "observed_foreign": false,
-      "runtime_required": false
-    },
-    {
       "name": "gssdp",
       "observed_version": "1.6.6-1.1",
       "explicit": false,
@@ -2038,70 +2017,70 @@
     },
     {
       "name": "gst-libav",
-      "observed_version": "1.28.9-2",
+      "observed_version": "1.28.9-3.1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "gst-plugin-pipewire",
-      "observed_version": "1:1.6.11-1",
+      "observed_version": "1:1.6.11-2",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "gst-plugin-va",
-      "observed_version": "1.28.9-2",
+      "observed_version": "1.28.9-3.1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "gst-plugins-bad",
-      "observed_version": "1.28.9-2",
+      "observed_version": "1.28.9-3.1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "gst-plugins-bad-libs",
-      "observed_version": "1.28.9-2",
+      "observed_version": "1.28.9-3.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "gst-plugins-base",
-      "observed_version": "1.28.9-2",
+      "observed_version": "1.28.9-3.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "gst-plugins-base-libs",
-      "observed_version": "1.28.9-2",
+      "observed_version": "1.28.9-3.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "gst-plugins-good",
-      "observed_version": "1.28.9-2",
+      "observed_version": "1.28.9-3.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "gst-plugins-ugly",
-      "observed_version": "1.28.9-2",
+      "observed_version": "1.28.9-3.1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "gstreamer",
-      "observed_version": "1.28.9-2",
+      "observed_version": "1.28.9-3.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -2352,8 +2331,15 @@
       "runtime_required": false
     },
     {
+      "name": "hyprfm-git",
+      "observed_version": "r744.g9808dd3-1",
+      "explicit": true,
+      "observed_foreign": true,
+      "runtime_required": false
+    },
+    {
       "name": "hyprgraphics",
-      "observed_version": "0.6.0-1.1",
+      "observed_version": "0.6.0-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -2416,9 +2402,16 @@
     },
     {
       "name": "hyprutils",
-      "observed_version": "0.14.3-1.1",
+      "observed_version": "0.14.4-1.1",
       "explicit": false,
       "observed_foreign": false,
+      "runtime_required": false
+    },
+    {
+      "name": "hyprwhspr",
+      "observed_version": "1.56.1-1",
+      "explicit": true,
+      "observed_foreign": true,
       "runtime_required": false
     },
     {
@@ -2451,7 +2444,7 @@
     },
     {
       "name": "imagemagick",
-      "observed_version": "7.1.2.35-1.1",
+      "observed_version": "7.1.2.36-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -2472,7 +2465,7 @@
     },
     {
       "name": "imlib2",
-      "observed_version": "1.13.0-1.1",
+      "observed_version": "1.13.0-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -2626,14 +2619,14 @@
     },
     {
       "name": "jdk-openjdk",
-      "observed_version": "27.0.1.0.3.u1-1",
+      "observed_version": "27.0.1.1.u4-1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "jdk21-openjdk",
-      "observed_version": "21.0.13.0.3.u1-1",
+      "observed_version": "21.0.13.1.u2-1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -2878,21 +2871,21 @@
     },
     {
       "name": "kitty",
-      "observed_version": "0.50.0-1.1",
+      "observed_version": "0.51.0-1.1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "kitty-shell-integration",
-      "observed_version": "0.50.0-1.1",
+      "observed_version": "0.51.0-1.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "kitty-terminfo",
-      "observed_version": "0.50.0-1.1",
+      "observed_version": "0.51.0-1.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -3144,7 +3137,7 @@
     },
     {
       "name": "lib32-glibc",
-      "observed_version": "2.44+r50+g1848099f063e-3",
+      "observed_version": "2.44+r78+gfcfb867c58ab-1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -3158,7 +3151,7 @@
     },
     {
       "name": "lib32-gnutls",
-      "observed_version": "3.8.13-3",
+      "observed_version": "3.8.14-1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -3214,7 +3207,7 @@
     },
     {
       "name": "lib32-libffi",
-      "observed_version": "3.8.0-1",
+      "observed_version": "3.8.1-1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -3389,7 +3382,7 @@
     },
     {
       "name": "lib32-mesa",
-      "observed_version": "3:26.2.6-1",
+      "observed_version": "3:26.3.1-4",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
@@ -3410,7 +3403,7 @@
     },
     {
       "name": "lib32-opencl-mesa",
-      "observed_version": "3:26.2.6-1",
+      "observed_version": "3:26.3.1-4",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
@@ -3459,14 +3452,14 @@
     },
     {
       "name": "lib32-vulkan-intel",
-      "observed_version": "3:26.2.6-1",
+      "observed_version": "3:26.3.1-4",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "lib32-vulkan-mesa-implicit-layers",
-      "observed_version": "3:26.2.6-1",
+      "observed_version": "3:26.3.1-4",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -4089,7 +4082,7 @@
     },
     {
       "name": "libffi",
-      "observed_version": "3.8.0-1.1",
+      "observed_version": "3.8.1-1.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -4117,7 +4110,7 @@
     },
     {
       "name": "libfontenc",
-      "observed_version": "1.1.9-1.1",
+      "observed_version": "1.1.10-1.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -4160,41 +4153,6 @@
     {
       "name": "libgcrypt",
       "observed_version": "1.12.4-1.1",
-      "explicit": false,
-      "observed_foreign": false,
-      "runtime_required": false
-    },
-    {
-      "name": "libgedit-amtk",
-      "observed_version": "5.11.0-1.1",
-      "explicit": false,
-      "observed_foreign": false,
-      "runtime_required": false
-    },
-    {
-      "name": "libgedit-gfls",
-      "observed_version": "1:0.5.0-1.1",
-      "explicit": false,
-      "observed_foreign": false,
-      "runtime_required": false
-    },
-    {
-      "name": "libgedit-gtksourceview",
-      "observed_version": "299.8.0-1.1",
-      "explicit": false,
-      "observed_foreign": false,
-      "runtime_required": false
-    },
-    {
-      "name": "libgedit-tepl",
-      "observed_version": "6.15.0-1.1",
-      "explicit": false,
-      "observed_foreign": false,
-      "runtime_required": false
-    },
-    {
-      "name": "libgee",
-      "observed_version": "0.20.8-1.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -4271,7 +4229,7 @@
     },
     {
       "name": "libgtop",
-      "observed_version": "2.41.3-2.1",
+      "observed_version": "2.41.4-1.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -4279,13 +4237,6 @@
     {
       "name": "libgudev",
       "observed_version": "238-4.1",
-      "explicit": false,
-      "observed_foreign": false,
-      "runtime_required": false
-    },
-    {
-      "name": "libhandy",
-      "observed_version": "1.8.3-3.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -4404,7 +4355,7 @@
     },
     {
       "name": "libjxl",
-      "observed_version": "0.12.0-1.1",
+      "observed_version": "0.13.0-1.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -4628,7 +4579,7 @@
     },
     {
       "name": "libmspub",
-      "observed_version": "0.1.5-1.1",
+      "observed_version": "0.1.6-1.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -4785,7 +4736,7 @@
       "observed_version": "0.8.9-1.1",
       "explicit": false,
       "observed_foreign": false,
-      "runtime_required": false
+      "runtime_required": true
     },
     {
       "name": "libnsl",
@@ -4893,13 +4844,6 @@
       "runtime_required": false
     },
     {
-      "name": "libpeas",
-      "observed_version": "1.38.1-2.1",
-      "explicit": false,
-      "observed_foreign": false,
-      "runtime_required": false
-    },
-    {
       "name": "libpgm",
       "observed_version": "5.3.128-4.1",
       "explicit": false,
@@ -4915,14 +4859,14 @@
     },
     {
       "name": "libpipewire",
-      "observed_version": "1:1.6.11-1",
+      "observed_version": "1:1.6.11-2",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "libplacebo",
-      "observed_version": "7.387.0-1",
+      "observed_version": "7.387.0-1.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -5020,7 +4964,7 @@
     },
     {
       "name": "libreoffice-fresh",
-      "observed_version": "26.8.2-3",
+      "observed_version": "26.8.3-1.1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
@@ -5167,7 +5111,7 @@
     },
     {
       "name": "libsrtp",
-      "observed_version": "1:2.8.1-1.1",
+      "observed_version": "1:2.8.2-1.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -5440,7 +5384,7 @@
     },
     {
       "name": "libvips",
-      "observed_version": "8.18.7-1",
+      "observed_version": "8.18.7-2",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -5468,7 +5412,7 @@
     },
     {
       "name": "libvlc",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -5643,7 +5587,7 @@
     },
     {
       "name": "libxfont2",
-      "observed_version": "2.0.9-1.1",
+      "observed_version": "2.0.10-1.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -5748,7 +5692,7 @@
     },
     {
       "name": "libxslt",
-      "observed_version": "1.1.45-2.1",
+      "observed_version": "1.1.45-3.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -5832,7 +5776,7 @@
     },
     {
       "name": "linux",
-      "observed_version": "7.3.4.arch1-2",
+      "observed_version": "7.3.5.arch1-1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
@@ -5846,28 +5790,28 @@
     },
     {
       "name": "linux-cachyos",
-      "observed_version": "7.3.4-1",
+      "observed_version": "7.3.5-2",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "linux-cachyos-headers",
-      "observed_version": "7.3.4-1",
+      "observed_version": "7.3.5-2",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "linux-cachyos-lts",
-      "observed_version": "6.18.60-2",
+      "observed_version": "6.18.60-3",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "linux-cachyos-lts-headers",
-      "observed_version": "6.18.60-2",
+      "observed_version": "6.18.60-3",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
@@ -5972,7 +5916,7 @@
     },
     {
       "name": "linux-headers",
-      "observed_version": "7.3.4.arch1-2",
+      "observed_version": "7.3.5.arch1-1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
@@ -6050,6 +5994,13 @@
     {
       "name": "llvm-lit",
       "observed_version": "23.1.5-2",
+      "explicit": false,
+      "observed_foreign": false,
+      "runtime_required": false
+    },
+    {
+      "name": "llvm21",
+      "observed_version": "21.1.8-1.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -6161,7 +6112,7 @@
     },
     {
       "name": "luajit",
-      "observed_version": "2.1.1794386141+63c8f1a-1.1",
+      "observed_version": "2.1.1795119671+96f7b29-1.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -6224,7 +6175,7 @@
     },
     {
       "name": "man-db",
-      "observed_version": "2.13.1-2.1",
+      "observed_version": "2.13.3-1.1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
@@ -6301,7 +6252,7 @@
     },
     {
       "name": "mesa",
-      "observed_version": "3:26.2.6-1",
+      "observed_version": "3:26.3.1-4",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
@@ -6310,6 +6261,13 @@
       "name": "mesa-utils",
       "observed_version": "9.0.0-7.1",
       "explicit": true,
+      "observed_foreign": false,
+      "runtime_required": false
+    },
+    {
+      "name": "meson",
+      "observed_version": "1.12.1-2",
+      "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
@@ -6336,7 +6294,7 @@
     },
     {
       "name": "mise",
-      "observed_version": "2026.11.8-1.1",
+      "observed_version": "2026.11.11-1.1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
@@ -6413,7 +6371,7 @@
     },
     {
       "name": "mpv",
-      "observed_version": "1:0.42.0-2.1",
+      "observed_version": "1:0.42.0-3.1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
@@ -6464,6 +6422,13 @@
       "name": "nano-syntax-highlighting",
       "observed_version": "2025.07.01.r0.g256995b-2",
       "explicit": true,
+      "observed_foreign": false,
+      "runtime_required": false
+    },
+    {
+      "name": "nasm",
+      "observed_version": "3.02-1.1",
+      "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
@@ -6539,14 +6504,14 @@
     },
     {
       "name": "nfs-utils",
-      "observed_version": "3.1.1-1.1",
+      "observed_version": "3.2.1-1.1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "nfsidmap",
-      "observed_version": "3.1.1-1.1",
+      "observed_version": "3.2.1-1.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -6581,7 +6546,7 @@
     },
     {
       "name": "noctalia",
-      "observed_version": "5.5.0-1.1",
+      "observed_version": "5.6.0-1.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -6595,7 +6560,7 @@
     },
     {
       "name": "nodejs",
-      "observed_version": "26.13.1-2",
+      "observed_version": "26.13.1-3",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -6630,7 +6595,7 @@
     },
     {
       "name": "npm",
-      "observed_version": "12.2.2-1",
+      "observed_version": "12.2.3-1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": true
@@ -6644,14 +6609,14 @@
     },
     {
       "name": "nspr",
-      "observed_version": "4.40-1.1",
+      "observed_version": "4.41-1.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "nss",
-      "observed_version": "3.133-1.1",
+      "observed_version": "3.134-1.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -6678,8 +6643,8 @@
       "runtime_required": false
     },
     {
-      "name": "nuvio-desktop-bin",
-      "observed_version": "0.1.35alpha-1",
+      "name": "nuvio-desktop",
+      "observed_version": "0.1.38_alpha-1",
       "explicit": true,
       "observed_foreign": true,
       "runtime_required": false
@@ -6756,7 +6721,7 @@
     },
     {
       "name": "opencl-mesa",
-      "observed_version": "3:26.2.6-1",
+      "observed_version": "3:26.3.1-4",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
@@ -7015,7 +6980,7 @@
     },
     {
       "name": "pcsclite",
-      "observed_version": "2.5.3-1.1",
+      "observed_version": "2.5.4-1.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -7071,7 +7036,7 @@
     },
     {
       "name": "perl-html-parser",
-      "observed_version": "3.86-2.1",
+      "observed_version": "3.87-1.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -7225,28 +7190,28 @@
     },
     {
       "name": "pipewire",
-      "observed_version": "1:1.6.11-1",
+      "observed_version": "1:1.6.11-2",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "pipewire-alsa",
-      "observed_version": "1:1.6.11-1",
+      "observed_version": "1:1.6.11-2",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "pipewire-audio",
-      "observed_version": "1:1.6.11-1",
+      "observed_version": "1:1.6.11-2",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "pipewire-pulse",
-      "observed_version": "1:1.6.11-1",
+      "observed_version": "1:1.6.11-2",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
@@ -7267,7 +7232,7 @@
     },
     {
       "name": "pkgconf",
-      "observed_version": "3.0.10-1.1",
+      "observed_version": "3.0.11-1.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -7309,7 +7274,7 @@
     },
     {
       "name": "pnpm",
-      "observed_version": "12.21.0-1.1",
+      "observed_version": "12.22.0-1.1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
@@ -7330,21 +7295,21 @@
     },
     {
       "name": "poppler",
-      "observed_version": "26.11.0-1",
+      "observed_version": "26.11.0-1.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "poppler-glib",
-      "observed_version": "26.11.0-1",
+      "observed_version": "26.11.0-1.1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "poppler-qt6",
-      "observed_version": "26.11.0-1",
+      "observed_version": "26.11.0-1.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -7396,6 +7361,13 @@
       "observed_version": "2.5.5-2.1",
       "explicit": false,
       "observed_foreign": false,
+      "runtime_required": false
+    },
+    {
+      "name": "prism-download-manager-bin",
+      "observed_version": "1.2.5-1",
+      "explicit": true,
+      "observed_foreign": true,
       "runtime_required": false
     },
     {
@@ -7658,6 +7630,13 @@
       "runtime_required": false
     },
     {
+      "name": "python-evdev",
+      "observed_version": "2.0.0-1.1",
+      "explicit": false,
+      "observed_foreign": false,
+      "runtime_required": false
+    },
+    {
       "name": "python-fido2",
       "observed_version": "2.2.1-1",
       "explicit": false,
@@ -7868,8 +7847,22 @@
       "runtime_required": false
     },
     {
+      "name": "python-markdown-it-py",
+      "observed_version": "4.2.0-1",
+      "explicit": false,
+      "observed_foreign": false,
+      "runtime_required": false
+    },
+    {
       "name": "python-markupsafe",
       "observed_version": "3.0.4-1.1",
+      "explicit": false,
+      "observed_foreign": false,
+      "runtime_required": false
+    },
+    {
+      "name": "python-mdurl",
+      "observed_version": "0.1.2-9",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -8036,8 +8029,15 @@
       "runtime_required": false
     },
     {
+      "name": "python-pulsectl",
+      "observed_version": "1:24.12.0-2",
+      "explicit": false,
+      "observed_foreign": false,
+      "runtime_required": false
+    },
+    {
       "name": "python-pwntools",
-      "observed_version": "4.15.0-2",
+      "observed_version": "4.15.1-1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
@@ -8120,6 +8120,13 @@
       "runtime_required": false
     },
     {
+      "name": "python-pyperclip",
+      "observed_version": "1.11.0-2",
+      "explicit": false,
+      "observed_foreign": false,
+      "runtime_required": false
+    },
+    {
       "name": "python-pyqt5",
       "observed_version": "5.15.11-7",
       "explicit": true,
@@ -8155,6 +8162,13 @@
       "runtime_required": false
     },
     {
+      "name": "python-pyudev",
+      "observed_version": "0.24.4-1",
+      "explicit": false,
+      "observed_foreign": false,
+      "runtime_required": false
+    },
+    {
       "name": "python-pyxdg",
       "observed_version": "0.28-8",
       "explicit": false,
@@ -8171,6 +8185,13 @@
     {
       "name": "python-requests",
       "observed_version": "2.34.2-1",
+      "explicit": false,
+      "observed_foreign": false,
+      "runtime_required": false
+    },
+    {
+      "name": "python-rich",
+      "observed_version": "15.0.0-1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -8239,8 +8260,29 @@
       "runtime_required": false
     },
     {
+      "name": "python-sounddevice",
+      "observed_version": "0.5.6-1",
+      "explicit": false,
+      "observed_foreign": true,
+      "runtime_required": false
+    },
+    {
+      "name": "python-soxr",
+      "observed_version": "1.1.0-2.1",
+      "explicit": false,
+      "observed_foreign": false,
+      "runtime_required": false
+    },
+    {
       "name": "python-tabulate",
       "observed_version": "0.10.0-1",
+      "explicit": false,
+      "observed_foreign": false,
+      "runtime_required": false
+    },
+    {
+      "name": "python-tqdm",
+      "observed_version": "4.70.1-1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -8387,7 +8429,7 @@
     },
     {
       "name": "qpwgraph",
-      "observed_version": "1.0.4-1.1",
+      "observed_version": "1.0.5-1.1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
@@ -8562,7 +8604,7 @@
     },
     {
       "name": "rdma-core",
-      "observed_version": "66.0-1",
+      "observed_version": "66.0-1.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -8695,7 +8737,7 @@
     },
     {
       "name": "ruff",
-      "observed_version": "0.17.5-1.1",
+      "observed_version": "0.17.6-1.1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
@@ -8870,7 +8912,7 @@
     },
     {
       "name": "simdjson",
-      "observed_version": "2:5.1.1-1.1",
+      "observed_version": "2:5.2.0-1.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -8912,7 +8954,7 @@
     },
     {
       "name": "sndio",
-      "observed_version": "1.10.0-1.4",
+      "observed_version": "1.11.0-1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -8975,7 +9017,7 @@
     },
     {
       "name": "spandsp",
-      "observed_version": "0.0.6-7",
+      "observed_version": "3.1.1-1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -9012,6 +9054,13 @@
       "name": "spice-protocol",
       "observed_version": "0.14.5-1",
       "explicit": false,
+      "observed_foreign": false,
+      "runtime_required": false
+    },
+    {
+      "name": "spirv-headers",
+      "observed_version": "1:1.4.363.0-1",
+      "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
     },
@@ -9072,9 +9121,23 @@
       "runtime_required": false
     },
     {
+      "name": "stb",
+      "observed_version": "20260415.205329.g31c1ad374564-1",
+      "explicit": false,
+      "observed_foreign": false,
+      "runtime_required": false
+    },
+    {
       "name": "stfl",
       "observed_version": "0.24-6",
       "explicit": false,
+      "observed_foreign": false,
+      "runtime_required": false
+    },
+    {
+      "name": "stow",
+      "observed_version": "2.4.1-1",
+      "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
     },
@@ -9234,7 +9297,7 @@
     },
     {
       "name": "telegram-desktop",
-      "observed_version": "7.4.4-1.1",
+      "observed_version": "7.4.4-2.1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
@@ -9332,7 +9395,7 @@
     },
     {
       "name": "tpm2-tss",
-      "observed_version": "4.2.1-2.1",
+      "observed_version": "4.2.2s-1.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -9493,7 +9556,7 @@
     },
     {
       "name": "turbostat",
-      "observed_version": "7.3.4-1",
+      "observed_version": "7.3.5-1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
@@ -9521,7 +9584,7 @@
     },
     {
       "name": "udiskie",
-      "observed_version": "2.7.0-2",
+      "observed_version": "2.8.2-1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
@@ -9619,7 +9682,7 @@
     },
     {
       "name": "uv",
-      "observed_version": "0.13.8-1.1",
+      "observed_version": "0.13.9-1.1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": true
@@ -9696,532 +9759,532 @@
     },
     {
       "name": "vlc-plugin-a52dec",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-aalib",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-alsa",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-aom",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-archive",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-aribb24",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-aribb25",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-ass",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-avahi",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-bluray",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-caca",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-cddb",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-chromecast",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-dav1d",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-dbus",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-dbus-screensaver",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-dca",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-dvb",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-dvd",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-faad2",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-ffmpeg",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-firewire",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-flac",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-fluidsynth",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-freetype",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-gme",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-gnutls",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-gstreamer",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-inflate",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-jack",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-journal",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-jpeg",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-kate",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-libsecret",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-lirc",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-live555",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-lua",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-mad",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-matroska",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-mdns",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-modplug",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-mpeg2",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-mpg123",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-mtp",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-musepack",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-nfs",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-notify",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-ogg",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-opus",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-png",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-pulse",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-samplerate",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-sdl",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-sftp",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-shout",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-smb",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-soxr",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-speex",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-srt",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-svg",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-tag",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-theora",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-twolame",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-udev",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-upnp",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-vorbis",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-vpx",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-x264",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-x265",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-xml",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugin-zvbi",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugins-all",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugins-base",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugins-extra",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugins-video-output",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vlc-plugins-visualization",
-      "observed_version": "3.0.24-1.1",
+      "observed_version": "3.0.24-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -10277,21 +10340,21 @@
     },
     {
       "name": "vulkan-intel",
-      "observed_version": "3:26.2.6-1",
+      "observed_version": "3:26.3.1-4",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vulkan-mesa-implicit-layers",
-      "observed_version": "3:26.2.6-1",
+      "observed_version": "3:26.3.1-4",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "vulkan-swrast",
-      "observed_version": "3:26.2.6-1",
+      "observed_version": "3:26.3.1-4",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -10340,7 +10403,7 @@
     },
     {
       "name": "webkit2gtk-4.1",
-      "observed_version": "2.54.2-1",
+      "observed_version": "2.54.3-1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -10410,7 +10473,7 @@
     },
     {
       "name": "wireshark-cli",
-      "observed_version": "4.7.4-1",
+      "observed_version": "4.7.4-2",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
@@ -10468,6 +10531,13 @@
       "name": "wpa_supplicant",
       "observed_version": "2:2.12-2.1",
       "explicit": true,
+      "observed_foreign": false,
+      "runtime_required": false
+    },
+    {
+      "name": "wtype",
+      "observed_version": "0.4-2.2",
+      "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
@@ -10542,6 +10612,13 @@
       "runtime_required": false
     },
     {
+      "name": "xclip",
+      "observed_version": "0.13-6.1",
+      "explicit": false,
+      "observed_foreign": false,
+      "runtime_required": false
+    },
+    {
       "name": "xcur2png",
       "observed_version": "0.7.1-9.1",
       "explicit": false,
@@ -10587,6 +10664,13 @@
       "name": "xdg-utils",
       "observed_version": "1.2.1-2",
       "explicit": true,
+      "observed_foreign": false,
+      "runtime_required": false
+    },
+    {
+      "name": "xdotool",
+      "observed_version": "4.20260303.1-1",
+      "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
@@ -10718,15 +10802,29 @@
     },
     {
       "name": "xz",
-      "observed_version": "5.8.3-1",
+      "observed_version": "5.8.4-2",
       "explicit": false,
       "observed_foreign": false,
+      "runtime_required": false
+    },
+    {
+      "name": "yapfast",
+      "observed_version": "0.4.1-1",
+      "explicit": true,
+      "observed_foreign": true,
       "runtime_required": false
     },
     {
       "name": "yazi",
       "observed_version": "26.9.1-2.1",
       "explicit": true,
+      "observed_foreign": false,
+      "runtime_required": false
+    },
+    {
+      "name": "ydotool",
+      "observed_version": "1.0.4-3.1",
+      "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
@@ -10774,7 +10872,7 @@
     },
     {
       "name": "zed",
-      "observed_version": "1.28.1-1",
+      "observed_version": "1.29.3-1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false

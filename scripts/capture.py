@@ -311,6 +311,7 @@ class Capture:
         additions = [
             "git",
             "git-lfs",
+            "libnotify",
             "github-cli",
             "python",
             "python-yaml",

@@ -35,6 +35,7 @@
   ],
   "user": [
     "camp-fi.service",
+    "hyprwhspr.service",
     "no-mistakes-daemon-786ed5c5.service",
     "wireplumber.service",
     "xdg-user-dirs.service",

@@ -1,11 +1,11 @@
-"""Install or run the persistent four-day local capture schedule."""
+"""Install or run the twice-daily local capture schedule."""
 
 from __future__ import annotations
 
 import argparse
 import subprocess
 import sys
-from datetime import UTC, datetime, timedelta
+from datetime import UTC, datetime
 
 from capture import Capture
 from common import (
@@ -15,20 +15,12 @@ from common import (
     REPO,
     ensure_user,
     lock,
-    read_json,
     reject_symlink_parents,
     run,
     write_json,
 )
 
-INTERVAL = timedelta(days=4)
 TIMER = "cachyos-capture.timer"
-
-
-def initialize() -> None:
-    """Anchor a newly installed schedule without delaying an existing schedule."""
-    if not CAPTURE_STATE.exists():
-        write_json(CAPTURE_STATE, {"anchor_at": datetime.now(UTC).isoformat()})
 
 
 def unit_files() -> dict[str, str]:
@@ -36,7 +28,7 @@ def unit_files() -> dict[str, str]:
     script = script.replace("\\", "\\\\").replace('"', '\\"').replace("%", "%%")
     return {
         "cachyos-capture.service": f'''[Unit]
-Description=Capture CachyOS environment when four days have elapsed
+Description=Capture CachyOS environment
 
 [Service]
 Type=oneshot
@@ -48,11 +40,10 @@ IOSchedulingClass=idle
 TimeoutStartSec=2h
 ''',
         TIMER: """[Unit]
-Description=Check whether the four-day CachyOS capture is due
+Description=Capture CachyOS environment twice daily
 
 [Timer]
-OnCalendar=hourly
-OnStartupSec=5min
+OnCalendar=*-*-* 09,21:00:00
 Persistent=true
 AccuracySec=1min
 Unit=cachyos-capture.service
@@ -73,34 +64,30 @@ def install() -> None:
             raise RuntimeError(f"Resolve existing unit symlink manually: {destination}")
         destination.write_text(text)
         destination.chmod(0o644)
-    with lock(REPO / ".state/operation.lock"):
-        initialize()
     run(["systemctl", "--user", "daemon-reload"])
     run(["systemctl", "--user", "enable", "--now", TIMER])
-    print("Four-day capture schedule installed. Captures remain local until you push.")
+    run(["systemctl", "--user", "restart", TIMER])
+    print(
+        "Twice-daily capture schedule installed. Captures remain local until you push."
+    )
 
 
-def capture_if_due() -> None:
-    # Use the same lock as manual capture and bootstrap, including the due check.
+def capture_scheduled() -> None:
     with lock(REPO / ".state/operation.lock"):
-        initialize()
-        state = read_json(CAPTURE_STATE)
-        timestamp = state.get("last_success_at", state.get("anchor_at"))
-        if not isinstance(timestamp, str):
-            raise TypeError("Capture schedule timestamp is missing or invalid")
-        previous = datetime.fromisoformat(timestamp)
-        if previous.tzinfo is None:
-            raise ValueError("Capture schedule timestamp must include its time zone")
-        due = previous + INTERVAL
-        if datetime.now(UTC) < due:
-            print(
-                f"Capture is not due. Next eligible time: {due.astimezone().isoformat()}"
-            )
-            return
         if not (PRIVATE / ".git").exists():
             raise RuntimeError(f"Private settings checkout is missing: {PRIVATE}")
         Capture(PRIVATE).execute()
         write_json(CAPTURE_STATE, {"last_success_at": datetime.now(UTC).isoformat()})
+    try:
+        run(
+            [
+                "notify-send",
+                "CachyOS capture complete",
+                "Local settings backup completed. Changes have not been pushed.",
+            ]
+        )
+    except (OSError, subprocess.CalledProcessError) as error:
+        print(f"Capture succeeded, but notification failed: {error}", file=sys.stderr)
 
 
 def main() -> None:
@@ -113,7 +100,7 @@ def main() -> None:
     if args.install:
         install()
     else:
-        capture_if_due()
+        capture_scheduled()
 
 
 if __name__ == "__main__":
