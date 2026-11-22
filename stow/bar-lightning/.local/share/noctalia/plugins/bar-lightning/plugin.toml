@@ -9,7 +9,7 @@ tags = ["bar", "visual"]
 [[layer]]
 id = "lightning"
 entry = "lightning.luau"
-layer = "overlay"
+layer = "top"
 anchors = ["top", "left", "right"]
 height = 35
 exclusive_zone = -1
