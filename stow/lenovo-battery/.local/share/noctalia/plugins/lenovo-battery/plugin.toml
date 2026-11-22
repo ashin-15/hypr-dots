@@ -1,0 +1,26 @@
+id = "ashin/lenovo-battery"
+name = "Lenovo Battery"
+version = "1.0.0"
+plugin_api = 43
+author = "ashin"
+license = "GPL-3.0"
+icon = "battery-charging"
+description = "Battery percentage and Lenovo conservation mode."
+tags = ["bar", "panel", "battery"]
+
+[[widget]]
+id = "widget"
+entry = "widget.luau"
+
+[[panel]]
+id = "panel"
+entry = "panel.luau"
+width = 290
+height = 280
+placement = "attached"
+position = "auto"
+open_near_click = true
+
+[[service]]
+id = "service"
+entry = "service.luau"

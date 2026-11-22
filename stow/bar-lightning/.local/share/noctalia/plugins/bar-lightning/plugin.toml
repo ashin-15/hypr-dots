@@ -1,0 +1,19 @@
+id = "ashin/bar-lightning"
+name = "Bar Lightning"
+version = "0.1.0"
+plugin_api = 36
+author = "ashin"
+description = "Occasional blue lightning crossing the top bar."
+tags = ["bar", "visual"]
+
+[[layer]]
+id = "lightning"
+entry = "lightning.luau"
+layer = "overlay"
+anchors = ["top", "left", "right"]
+height = 35
+exclusive_zone = -1
+keyboard = "none"
+click_through = true
+output = "eDP-1"
+visible = true

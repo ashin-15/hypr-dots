@@ -111,6 +111,16 @@ hl.bind(mainMod .. " + SHIFT + W", hl.dsp.exec_cmd(noctCall .. "panel-toggle wal
 -- Clipboard
 hl.bind(mainMod .. " + V", hl.dsp.exec_cmd(noctCall .. "panel-toggle clipboard"))
 
+-- nothing buds
+hl.bind(mainMod .. " + SHIFT + E", hl.dsp.exec_cmd(noctCall .. "panel-toggle zyrex/nothing-ear:panel"))
+
+-- Hyprwhspr
+hl.bind(
+	"ALT + D",
+	hl.dsp.exec_cmd("/usr/lib/hyprwhspr/config/hyprland/hyprwhspr-tray.sh record"),
+	{ description = "Speech-to-text" }
+)
+
 --------------------
 ---- WORKSPACES ----
 --------------------
