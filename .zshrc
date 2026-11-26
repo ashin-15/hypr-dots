@@ -10,8 +10,8 @@ source ~/.zsh-plugins/zsh-snap/znap.zsh
 HISTFILE=$HOME/.local/share/history/zsh_history
 HISTSIZE=1000
 SAVEHIST=10000
-setopt hist_ignore_all_dups 
-setopt share_history       
+setopt hist_ignore_all_dups
+setopt share_history
 setopt append_history
 
 # Manpager
@@ -57,15 +57,17 @@ preexec() { echo -ne '\e[5 q' ;}
 export ANDROID_HOME="$HOME/Android/Sdk"
 
 # PATH setup
-for dir in "$HOME/.local/bin" "$HOME/.local/share/npm/bin" "$HOME/.cargo/bin" "$HOME/.bun/bin" "$HOME/.npm-global/bin" "/home/ashin/.local/bin" "$ANDROID_HOME/platform-tools:$ANDROID_HOME/cmdline-tools/latest/bin:$PATH"; do
-    [ -d "$dir" ] && PATH="${dir}:$PATH"
+for dir in "$HOME/.local/bin" "$HOME/.local/share/npm/bin" "$HOME/.cargo/bin" "$HOME/.bun/bin" "$HOME/.npm-global/bin" "$ANDROID_HOME/platform-tools" "$ANDROID_HOME/cmdline-tools/latest/bin"; do
+    if [[ -d "$dir" && ":$PATH:" != *":$dir:"* ]]; then
+        PATH="$dir:$PATH"
+    fi
 done
 export PATH
 
 
 # Aliases
-alias ls='exa --icons -l'
-alias update='cp -r ~/.config/{hypr,alacritty,kitty,gtk-3.0,nvim,zathura} ~/Repos/hypr-dots/config/ && cp ~/{.zshrc,.zshenv} ~/Repos/hypr-dots/ && cp -r ~/.agents ~/Repos/hypr-dots/'
+alias ls='eza --icons -l'
+alias update='"$HOME/Repos/hypr-dots/capture.sh"'
 
 # for toggling battery conservation
 alias batmode='~/.local/bin/bat-mode'
@@ -75,13 +77,6 @@ alias batmode='~/.local/bin/bat-mode'
 
 # To customize prompt, run `p10k configure` or edit ~/.p10k.zsh.
 [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
-
-if [ -d "/home/ashin/Waterfox" ]; then
-  rm -rf ~/Waterfox
-fi
-
-# Added by Antigravity CLI installer
-export PATH="/home/ashin/.local/bin:$PATH"
 
 # Added by LM Studio CLI (lms)
 export PATH="$PATH:/home/ashin/.lmstudio/bin"

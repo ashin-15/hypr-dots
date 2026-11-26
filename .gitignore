@@ -1,1 +1,8 @@
 .agents/skills/*
+__pycache__/
+*.pyc
+.state/
+.lavish/
+.ruff_cache/
+*.log
+*.lock
