@@ -50,7 +50,7 @@
     },
     {
       "name": "ada",
-      "observed_version": "4.0.0-1.1",
+      "observed_version": "4.1.1-1.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -106,7 +106,7 @@
     },
     {
       "name": "alsa-card-profiles",
-      "observed_version": "1:1.6.11-2",
+      "observed_version": "1:1.6.12-1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -624,7 +624,7 @@
     },
     {
       "name": "cachyos-packageinstaller",
-      "observed_version": "2.0.1-1",
+      "observed_version": "2.0.2-1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
@@ -771,7 +771,7 @@
     },
     {
       "name": "cinnamon-translations",
-      "observed_version": "6.8.1-1",
+      "observed_version": "6.8.2-1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
@@ -953,14 +953,14 @@
     },
     {
       "name": "cursor-bin",
-      "observed_version": "3.31.15-1",
+      "observed_version": "3.32.4-1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "cython",
-      "observed_version": "3.3.1-1.1",
+      "observed_version": "3.3.2-1.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -1128,7 +1128,7 @@
     },
     {
       "name": "docker",
-      "observed_version": "1:29.10.0-1.1",
+      "observed_version": "1:29.10.1-1.1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
@@ -1275,7 +1275,7 @@
     },
     {
       "name": "epic-games-launcher-bin",
-      "observed_version": "0.122.0-1",
+      "observed_version": "0.123.0-1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
@@ -1366,7 +1366,7 @@
     },
     {
       "name": "fd",
-      "observed_version": "10.5.0-3.1",
+      "observed_version": "10.5.2-1.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -1590,14 +1590,14 @@
     },
     {
       "name": "gcc",
-      "observed_version": "16.2.1+r23+gd564253eb6c8-3",
+      "observed_version": "16.2.1+r501+g4c5507b1d4e9-1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "gcc-libs",
-      "observed_version": "16.2.1+r23+gd564253eb6c8-3",
+      "observed_version": "16.2.1+r501+g4c5507b1d4e9-1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -1702,7 +1702,7 @@
     },
     {
       "name": "github-cli",
-      "observed_version": "2.105.0-1",
+      "observed_version": "2.106.0-1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": true
@@ -1730,7 +1730,7 @@
     },
     {
       "name": "glib2",
-      "observed_version": "2.90.1-1.1",
+      "observed_version": "2.90.2-1.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -1849,7 +1849,7 @@
     },
     {
       "name": "google-cloud-cli",
-      "observed_version": "594.0.1-1.1",
+      "observed_version": "594.0.1-2.1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
@@ -2024,7 +2024,7 @@
     },
     {
       "name": "gst-plugin-pipewire",
-      "observed_version": "1:1.6.11-2",
+      "observed_version": "1:1.6.12-1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
@@ -2108,7 +2108,7 @@
     },
     {
       "name": "gtk-update-icon-cache",
-      "observed_version": "1:4.24.1-1.1",
+      "observed_version": "1:4.24.2-1.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -2136,7 +2136,7 @@
     },
     {
       "name": "gtk4",
-      "observed_version": "1:4.24.1-1.1",
+      "observed_version": "1:4.24.2-1.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -2234,7 +2234,7 @@
     },
     {
       "name": "hdf5",
-      "observed_version": "2.2.0-1.1",
+      "observed_version": "2.3.0-1.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -2332,21 +2332,21 @@
     },
     {
       "name": "hyprgraphics",
-      "observed_version": "0.6.0-2.1",
+      "observed_version": "0.7.0-1.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "hyprland",
-      "observed_version": "0.57.2-1.1",
+      "observed_version": "0.57.2-2.1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "hyprland-guiutils",
-      "observed_version": "0.2.2-6.1",
+      "observed_version": "0.2.2-7.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -2374,7 +2374,7 @@
     },
     {
       "name": "hyprpolkitagent",
-      "observed_version": "0.2.0-3.1",
+      "observed_version": "0.2.0-4.1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
@@ -2388,7 +2388,7 @@
     },
     {
       "name": "hyprtoolkit",
-      "observed_version": "0.6.0-3.1",
+      "observed_version": "0.7.0-1.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -3039,7 +3039,7 @@
     },
     {
       "name": "layer-shell-qt",
-      "observed_version": "6.8.3-1.1",
+      "observed_version": "6.8.3-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -3130,7 +3130,7 @@
     },
     {
       "name": "lib32-gcc-libs",
-      "observed_version": "16.2.1+r23+gd564253eb6c8-3",
+      "observed_version": "16.2.1+r501+g4c5507b1d4e9-1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -3501,7 +3501,7 @@
     },
     {
       "name": "lib32-zstd",
-      "observed_version": "1.5.7-2",
+      "observed_version": "1.6.0-1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -3543,7 +3543,7 @@
     },
     {
       "name": "libasan",
-      "observed_version": "16.2.1+r23+gd564253eb6c8-3",
+      "observed_version": "16.2.1+r501+g4c5507b1d4e9-1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -3578,7 +3578,7 @@
     },
     {
       "name": "libatomic",
-      "observed_version": "16.2.1+r23+gd564253eb6c8-3",
+      "observed_version": "16.2.1+r501+g4c5507b1d4e9-1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -3851,7 +3851,7 @@
     },
     {
       "name": "libcups",
-      "observed_version": "2:2.4.20-1",
+      "observed_version": "2:2.4.20-2",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -4040,7 +4040,7 @@
     },
     {
       "name": "libetonyek",
-      "observed_version": "0.1.13-3.1",
+      "observed_version": "0.1.15-1.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -4103,7 +4103,7 @@
     },
     {
       "name": "libfm-qt",
-      "observed_version": "2.5.0-1.1",
+      "observed_version": "2.5.0-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -4145,7 +4145,7 @@
     },
     {
       "name": "libgcc",
-      "observed_version": "16.2.1+r23+gd564253eb6c8-3",
+      "observed_version": "16.2.1+r501+g4c5507b1d4e9-1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -4159,7 +4159,7 @@
     },
     {
       "name": "libgfortran",
-      "observed_version": "16.2.1+r23+gd564253eb6c8-3",
+      "observed_version": "16.2.1+r501+g4c5507b1d4e9-1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -4194,7 +4194,7 @@
     },
     {
       "name": "libgomp",
-      "observed_version": "16.2.1+r23+gd564253eb6c8-3",
+      "observed_version": "16.2.1+r501+g4c5507b1d4e9-1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -4250,7 +4250,7 @@
     },
     {
       "name": "libhwasan",
-      "observed_version": "16.2.1+r23+gd564253eb6c8-3",
+      "observed_version": "16.2.1+r501+g4c5507b1d4e9-1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -4313,7 +4313,7 @@
     },
     {
       "name": "libinput",
-      "observed_version": "1.32.0-1.1",
+      "observed_version": "1.32.0-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -4425,7 +4425,7 @@
     },
     {
       "name": "liblsan",
-      "observed_version": "16.2.1+r23+gd564253eb6c8-3",
+      "observed_version": "16.2.1+r501+g4c5507b1d4e9-1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -4551,7 +4551,7 @@
     },
     {
       "name": "libmongocrypt",
-      "observed_version": "1.21.1-2",
+      "observed_version": "1.21.2-1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -4768,7 +4768,7 @@
     },
     {
       "name": "libobjc",
-      "observed_version": "16.2.1+r23+gd564253eb6c8-3",
+      "observed_version": "16.2.1+r501+g4c5507b1d4e9-1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -4859,7 +4859,7 @@
     },
     {
       "name": "libpipewire",
-      "observed_version": "1:1.6.11-2",
+      "observed_version": "1:1.6.12-1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -4929,7 +4929,7 @@
     },
     {
       "name": "libquadmath",
-      "observed_version": "16.2.1+r23+gd564253eb6c8-3",
+      "observed_version": "16.2.1+r501+g4c5507b1d4e9-1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -5139,7 +5139,7 @@
     },
     {
       "name": "libstdc++",
-      "observed_version": "16.2.1+r23+gd564253eb6c8-3",
+      "observed_version": "16.2.1+r501+g4c5507b1d4e9-1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -5265,14 +5265,14 @@
     },
     {
       "name": "libtsan",
-      "observed_version": "16.2.1+r23+gd564253eb6c8-3",
+      "observed_version": "16.2.1+r501+g4c5507b1d4e9-1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "libubsan",
-      "observed_version": "16.2.1+r23+gd564253eb6c8-3",
+      "observed_version": "16.2.1+r501+g4c5507b1d4e9-1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -5482,7 +5482,7 @@
     },
     {
       "name": "libwps",
-      "observed_version": "0.4.14-4.1",
+      "observed_version": "0.4.15-1.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -5776,7 +5776,7 @@
     },
     {
       "name": "linux",
-      "observed_version": "7.3.5.arch1-1",
+      "observed_version": "7.3.6.arch1-1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
@@ -5790,28 +5790,28 @@
     },
     {
       "name": "linux-cachyos",
-      "observed_version": "7.3.5-2",
+      "observed_version": "7.3.6-1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "linux-cachyos-headers",
-      "observed_version": "7.3.5-2",
+      "observed_version": "7.3.6-1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "linux-cachyos-lts",
-      "observed_version": "6.18.60-3",
+      "observed_version": "6.18.65-1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "linux-cachyos-lts-headers",
-      "observed_version": "6.18.60-3",
+      "observed_version": "6.18.65-1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
@@ -5916,7 +5916,7 @@
     },
     {
       "name": "linux-headers",
-      "observed_version": "7.3.5.arch1-1",
+      "observed_version": "7.3.6.arch1-1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
@@ -6112,7 +6112,7 @@
     },
     {
       "name": "luajit",
-      "observed_version": "2.1.1795119671+96f7b29-1.1",
+      "observed_version": "2.1.1795687819+3bfb8fa-1.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -6679,7 +6679,7 @@
     },
     {
       "name": "ollama",
-      "observed_version": "0.40.17-1.1",
+      "observed_version": "0.40.18-1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
@@ -7190,28 +7190,28 @@
     },
     {
       "name": "pipewire",
-      "observed_version": "1:1.6.11-2",
+      "observed_version": "1:1.6.12-1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "pipewire-alsa",
-      "observed_version": "1:1.6.11-2",
+      "observed_version": "1:1.6.12-1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "pipewire-audio",
-      "observed_version": "1:1.6.11-2",
+      "observed_version": "1:1.6.12-1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "pipewire-pulse",
-      "observed_version": "1:1.6.11-2",
+      "observed_version": "1:1.6.12-1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
@@ -7428,7 +7428,7 @@
     },
     {
       "name": "python",
-      "observed_version": "3.14.10-2",
+      "observed_version": "3.14.10-3",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": true
@@ -7568,7 +7568,7 @@
     },
     {
       "name": "python-dateutil",
-      "observed_version": "2.9.0-8",
+      "observed_version": "4.0.0-1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -7659,7 +7659,7 @@
     },
     {
       "name": "python-fonttools",
-      "observed_version": "4.68.0-1.1",
+      "observed_version": "4.69.1-1.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -7841,7 +7841,7 @@
     },
     {
       "name": "python-markdown",
-      "observed_version": "3.11.3-1",
+      "observed_version": "3.11.4-1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -8226,7 +8226,7 @@
     },
     {
       "name": "python-sentry_sdk",
-      "observed_version": "2.75.0-1",
+      "observed_version": "3.0.0-1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -8478,91 +8478,91 @@
     },
     {
       "name": "qt6-5compat",
-      "observed_version": "6.12.0-1.1",
+      "observed_version": "6.12.1-1.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": true
     },
     {
       "name": "qt6-base",
-      "observed_version": "6.12.0-5.1",
+      "observed_version": "6.12.1-1.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "qt6-declarative",
-      "observed_version": "6.12.0-4.1",
+      "observed_version": "6.12.1-1.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": true
     },
     {
       "name": "qt6-imageformats",
-      "observed_version": "6.12.0-1.1",
+      "observed_version": "6.12.1-1.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "qt6-multimedia",
-      "observed_version": "6.12.0-1.1",
+      "observed_version": "6.12.1-1.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": true
     },
     {
       "name": "qt6-multimedia-ffmpeg",
-      "observed_version": "6.12.0-1.1",
+      "observed_version": "6.12.1-1.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "qt6-shadertools",
-      "observed_version": "6.12.0-1.1",
+      "observed_version": "6.12.1-1.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "qt6-speech",
-      "observed_version": "6.12.0-1.1",
+      "observed_version": "6.12.1-1.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "qt6-svg",
-      "observed_version": "6.12.0-1.1",
+      "observed_version": "6.12.1-1.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "qt6-translations",
-      "observed_version": "6.12.0-1",
+      "observed_version": "6.12.1-1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "qt6-virtualkeyboard",
-      "observed_version": "6.12.0-1.1",
+      "observed_version": "6.12.1-1.1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "qt6-wayland",
-      "observed_version": "6.12.0-1.1",
+      "observed_version": "6.12.1-1.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "qt6ct",
-      "observed_version": "0.11-9.1",
+      "observed_version": "0.11-10.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -8772,21 +8772,21 @@
     },
     {
       "name": "scx-manager",
-      "observed_version": "1.16.0-1",
+      "observed_version": "1.17.1-1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "scx-scheds",
-      "observed_version": "1.1.4-2",
+      "observed_version": "1.1.5-1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "scx-tools",
-      "observed_version": "1.1.3-1.1",
+      "observed_version": "1.2.0-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -8919,7 +8919,7 @@
     },
     {
       "name": "simdutf",
-      "observed_version": "9.3.1-1.1",
+      "observed_version": "9.3.2-1.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -9304,14 +9304,14 @@
     },
     {
       "name": "telegram-desktop",
-      "observed_version": "7.4.6-1.1",
+      "observed_version": "7.4.6-3.1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
     },
     {
       "name": "tesseract",
-      "observed_version": "5.5.4-1.1",
+      "observed_version": "5.5.5-1.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -9402,7 +9402,7 @@
     },
     {
       "name": "tpm2-tss",
-      "observed_version": "4.2.2s-1.1",
+      "observed_version": "4.2.2s-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -9703,7 +9703,7 @@
     },
     {
       "name": "uv",
-      "observed_version": "0.13.9-1.1",
+      "observed_version": "0.13.10-1.1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": true
@@ -10669,7 +10669,7 @@
     },
     {
       "name": "xdg-desktop-portal-hyprland",
-      "observed_version": "1.5.0-1.1",
+      "observed_version": "1.5.0-2.1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false
@@ -10893,7 +10893,7 @@
     },
     {
       "name": "zed",
-      "observed_version": "1.29.3-2",
+      "observed_version": "1.30.2-1",
       "explicit": true,
       "observed_foreign": false,
       "runtime_required": false
@@ -11012,7 +11012,7 @@
     },
     {
       "name": "zstd",
-      "observed_version": "1.5.7-4",
+      "observed_version": "1.6.0-1",
       "explicit": false,
       "observed_foreign": false,
       "runtime_required": false

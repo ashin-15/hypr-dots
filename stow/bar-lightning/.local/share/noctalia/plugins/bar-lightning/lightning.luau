@@ -1,81 +1,115 @@
 --!nonstrict
--- A shallow, continuous line modeled on the reference animation.
-local wave = { 0.5, 0.7, 0.4, 0.66, 0.62, 0.36, 0.69, 0.39,
-    0.67, 0.38, 0.69, 0.4, 0.65, 0.37, 0.66, 0.42, 0.5 }
-local duration = 1350
--- Conservative gaps in the current 1920px eDP-1 bar layout. They scale with
--- output width, but must be revisited if the bar's widget arrangement changes.
-local now = noctalia.nowMs()
+local frameInterval = 1000 / 30
+local layoutWidth = 1920
+local layerHeight = 35
+local edgeInset = 3
 local gaps = {
-    { first = 250 / 1920, last = 800 / 1920, interval = 9000, nextStrike = now + 3000 },
-    { first = 1120 / 1920, last = 1435 / 1920, interval = 13000, nextStrike = now + 6000 },
+    { first = 250 / layoutWidth, last = 800 / layoutWidth },
+    { first = 1120 / layoutWidth, last = 1416 / layoutWidth },
+}
+local beadLayers = {
+    { spacing = 110, speed = 38, halo = 8, core = 4, glow = "primary/0.17", light = "#ffffff88" },
+    { spacing = 65, speed = 70, halo = 6, core = 3, glow = "primary/0.32", light = "#ffffffe6" },
 }
 
-local function outputWidth()
+local startedAt = noctalia.nowMs()
+local nextFrame = startedAt + frameInterval
+local width = layoutWidth
+
+local function updateWidth()
     local name = layer.outputName()
     for _, output in ipairs(noctalia.outputs()) do
         if output.name == name and output.width and output.width > 0 then
-            return output.width
+            width = output.width
+            return
         end
     end
-    return 1920
 end
 
-local function render(nowMs)
-    local width = outputWidth()
+local function renderGap(startX, gapWidth, elapsed)
+    -- Flex lays these rows out vertically. Paint-only offsets place all of
+    -- their centers on the same baseline inside the clipped gap.
+    local rows = {}
+    local height = 0
+    local function addRow(rowWidth, rowHeight, offset, spacing, children)
+        table.insert(rows, ui.row({
+            width = rowWidth,
+            height = rowHeight,
+            gap = spacing,
+            translateX = offset,
+            translateY = layerHeight / 2 - height - rowHeight / 2,
+        }, children))
+        height += rowHeight
+    end
+
+    addRow(gapWidth, 7, 0, 0, {
+        ui.box({ width = gapWidth, height = 7, fill = "primary/0.055", softness = 3 }),
+    })
+    addRow(gapWidth, 3, 0, 0, {
+        ui.box({ width = gapWidth, height = 3, fill = "primary/0.17", softness = 1 }),
+    })
+    addRow(gapWidth, 1, 0, 0, {
+        ui.box({ width = gapWidth, height = 1, fill = "primary/0.62" }),
+    })
+
+    for _, beads in ipairs(beadLayers) do
+        -- One global grid per speed. Extra dots on both ends let the viewport
+        -- clip the drifting rows without a visible jump when the phase wraps.
+        local spacing = beads.spacing
+        local offset = (elapsed * beads.speed - startX) % spacing - spacing
+        local count = math.ceil(gapWidth / spacing) + 2
+        local function addBeads(diameter, fill, softness)
+            local dots = {}
+            for index = 1, count do
+                dots[index] = ui.box({
+                    width = diameter,
+                    height = diameter,
+                    radius = diameter / 2,
+                    softness = softness,
+                    fill = fill,
+                })
+            end
+            addRow((count - 1) * spacing + diameter, diameter, offset - diameter / 2, spacing - diameter, dots)
+        end
+        addBeads(beads.halo, beads.glow, 2)
+        addBeads(beads.core, beads.light, 0)
+    end
+
+    return ui.column({ width = gapWidth, height = layerHeight, align = "start", clip = true }, rows)
+end
+
+local function render(now)
     local children = {}
     local previousEnd = 0
+    local elapsed = math.max(0, now - startedAt) / 1000
     for _, gap in ipairs(gaps) do
-        local startX = math.floor(gap.first * width) + 3
-        local endX = math.floor(gap.last * width) - 3
-        local progress = gap.startedAt and (nowMs - gap.startedAt) / duration or 0
-        local fade = math.max(0, math.min(1, progress * 12, (1 - progress) * 4))
-        table.insert(children, ui.box({ width = startX - previousEnd, height = 1 }))
-        table.insert(children, ui.graph({
-            values = wave,
-            width = endX - startX,
-            height = 15,
-            color = "#7dcfff",
-            lineWidth = 2,
-            fillOpacity = 0,
-            opacity = fade * 0.85,
-        }))
-        previousEnd = endX
+        local startX = math.floor(gap.first * width) + edgeInset
+        local endX = math.floor(gap.last * width) - edgeInset
+        if endX > startX then
+            table.insert(children, ui.box({ width = startX - previousEnd, height = 1 }))
+            table.insert(children, renderGap(startX, endX - startX, elapsed))
+            previousEnd = endX
+        end
     end
-    layer.render(ui.row({ flexGrow = 1, clip = true, align = "center" }, {
-        ui.row({}, children),
-    }))
+    layer.render(ui.row({ flexGrow = 1, align = "center" }, children))
 end
 
 function update()
-    local nowMs = noctalia.nowMs()
-    for _, gap in ipairs(gaps) do
-        if gap.startedAt == nil and nowMs >= gap.nextStrike then
-            gap.startedAt = nowMs
-            layer.setNeedsFrameTick(true)
-        end
-    end
+    updateWidth()
 end
 
 function onFrameTick(_deltaMs)
-    local nowMs = noctalia.nowMs()
-    local active = false
-    for _, gap in ipairs(gaps) do
-        if gap.startedAt ~= nil then
-            local elapsed = nowMs - gap.startedAt
-            if elapsed >= duration or elapsed < 0 then
-                gap.startedAt = nil
-                gap.nextStrike = nowMs + gap.interval
-            else
-                active = true
-            end
-        end
+    local now = noctalia.nowMs()
+    if now < nextFrame then
+        return
     end
-    render(nowMs)
-    if not active then
-        layer.setNeedsFrameTick(false)
-    end
+
+    -- Skip missed slots after a stall instead of submitting catch-up frames.
+    local missed = math.floor((now - nextFrame) / frameInterval)
+    nextFrame += (missed + 1) * frameInterval
+    render(now)
 end
 
-noctalia.setUpdateInterval(1000)
-render(now)
+updateWidth()
+render(startedAt)
+layer.setNeedsFrameTick(true)

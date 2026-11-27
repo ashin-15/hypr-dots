@@ -1,9 +1,9 @@
 id = "ashin/bar-lightning"
 name = "Bar Lightning"
 version = "0.1.0"
-plugin_api = 36
+plugin_api = 52
 author = "ashin"
-description = "Occasional blue lightning crossing the top bar."
+description = "A steady, theme-colored glow with beads drifting across the top bar gaps."
 tags = ["bar", "visual"]
 
 [[layer]]
