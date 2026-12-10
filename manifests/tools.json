@@ -7,7 +7,6 @@
     "@fission-ai/openspec",
     "@github/copilot",
     "@openai/codex",
-    "omnirush",
     "playwright",
     "sql.js",
     "systray2",
@@ -34,6 +33,7 @@
     "clippy",
     "rust-docs",
     "rust-src",
+    "rust-std-aarch64-linux-android",
     "rust-std",
     "rustc",
     "rustfmt"
@@ -55,12 +55,6 @@
       "name": "kiro-cli",
       "url": "https://cli.kiro.dev/install",
       "shell": "bash",
-      "args": []
-    },
-    {
-      "name": "no-mistakes",
-      "url": "https://raw.githubusercontent.com/kunchenguid/no-mistakes/main/docs/install.sh",
-      "shell": "sh",
       "args": []
     },
     {

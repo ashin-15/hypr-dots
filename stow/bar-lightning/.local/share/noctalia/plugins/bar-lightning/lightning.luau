@@ -1,5 +1,5 @@
 --!nonstrict
-local frameInterval = 1000 / 30
+local frameInterval = 1000 / 24
 local layoutWidth = 1920
 local layerHeight = 35
 local edgeInset = 3

@@ -12,7 +12,7 @@ Approval: Approved by user on 2026-10-16; GRUB appearance excluded.
 - Noctalia uses `~/.config/noctalia/config.toml`; effective GUI overrides are confirmed in `~/.local/state/noctalia/settings.toml`. Capture that settings file and required palette/plugin assets; exclude clipboard, recent usage, and notification history.
 - Additional installers include npm globals, Bun globals, uv tools, rustup/Cargo, and custom executables under `~/.local/bin`.
 - Existing clean repository: `/home/ashin/Repos/hypr-dots`, remote `git@github.com:ashin-15/hypr-dots.git`. Its tracked configuration includes older Noctalia JSON settings, so it is not a complete current snapshot.
-- Custom user services include camp-fi, Hermes gateway, and no-mistakes. Service definitions contain hardcoded home paths.
+- Custom user services include camp-fi and Hermes gateway. Service definitions contain hardcoded home paths.
 - Enabled system services include databases, networking, Docker, VPN, display manager, and power management. Do not replay every enabled service on another installation without reviewing applicability.
 - GitHub CLI authentication works outside the network sandbox.
 
@@ -74,7 +74,7 @@ camp-fi source is `git@github.com:ashin-15/camp-fi.git`, currently checked out a
 
 ## Services and system configuration
 
-Restore camp-fi and no-mistakes with their dependencies and captured enabled intent. Restore other custom user unit enabled/disabled intent, including leaving the observed disabled Hermes gateway disabled. Enable selected system services after validating package availability and conflicts. Do not blindly replay mutually competing network, power, or display-manager services. Capture relevant reviewed `/etc` overrides separately from generated machine files; never replace fstab, crypttab, machine-id, host keys, disk identifiers, boot entries, or hardware-specific network profiles from this machine.
+Restore camp-fi with its dependencies and captured enabled intent. Restore other custom user unit enabled/disabled intent, including leaving the observed disabled Hermes gateway disabled. Enable selected system services after validating package availability and conflicts. Do not blindly replay mutually competing network, power, or display-manager services. Capture relevant reviewed `/etc` overrides separately from generated machine files; never replace fstab, crypttab, machine-id, host keys, disk identifiers, boot entries, or hardware-specific network profiles from this machine.
 
 ## Execution, rollback, and resource costs
 

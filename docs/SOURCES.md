@@ -4,7 +4,6 @@
 - [Claude Code installation](https://support.claude.com/en/articles/14552382-your-first-day-in-claude-code)
 - [Antigravity CLI](https://github.com/google-antigravity/antigravity-cli)
 - [Kiro downloads](https://kiro.dev/downloads/)
-- [no-mistakes installer](https://github.com/kunchenguid/no-mistakes)
 - [Hermes source](https://github.com/NousResearch/hermes-agent)
 - [camp-fi source](https://github.com/ashin-15/camp-fi)
 - [Android SDK tooling and licenses](https://developer.android.com/tools/agents/android-cli/commands/sdk_install)

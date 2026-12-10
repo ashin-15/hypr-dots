@@ -18,7 +18,7 @@ Recreate the user's installed tools and environment from GitHub through one boot
 - Restic is not part of this workflow.
 - Ask consequential questions as inspection proceeds.
 - The private repository contains personal application, editor, and AI settings. Credentials and private keys are excluded; authentication is performed again on the new installation.
-- Restore and enable camp-fi and no-mistakes when their dependencies are available. Other custom user services retain their captured enabled/disabled intent.
+- Restore and enable camp-fi when its dependencies are available. Other custom user services retain their captured enabled/disabled intent.
 - Fetch Android SDK components during bootstrap. Do not download AI model weights.
 - Include the current SDDM login theme and its assets, independently of user-session desktop themes.
 
@@ -49,7 +49,7 @@ Recreate the user's installed tools and environment from GitHub through one boot
 | ID | Requirement |
 | --- | --- |
 | FR-009 | Fetch Android command-line tooling, platform tools, current stable build tools, NDK, and CMake; include currently used API targets 35 and 36 as well as the current stable platform. Record actual resolved component IDs and support project-specific component additions. |
-| FR-010 | Recreate and enable camp-fi and no-mistakes only after their executables, source checkouts, configuration, and service files are restored. Report missing sign-ins or other required inputs. |
+| FR-010 | Recreate and enable camp-fi only after its executable, source checkout, configuration, and service file are restored. Report missing sign-ins or other required inputs. |
 | FR-011 | Public and private repositories remain independently reviewable, with no private settings embedded in public configuration or logs. |
 | FR-012 | Back up and restore the active SDDM star-rail theme, its exact QML/configuration/video assets, selecting configuration, and runtime dependencies. Enable SDDM as the target display manager without restarting the current working session. |
 

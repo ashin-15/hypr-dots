@@ -284,11 +284,6 @@
     },
     {
       "root": "home",
-      "path": ".no-mistakes/config.yaml",
-      "type": "file"
-    },
-    {
-      "root": "home",
       "path": ".config/opencode/AGENTS.md",
       "type": "file"
     },
@@ -686,12 +681,6 @@
       "name": "kiro-cli",
       "url": "https://cli.kiro.dev/install",
       "shell": "bash",
-      "args": []
-    },
-    {
-      "name": "no-mistakes",
-      "url": "https://raw.githubusercontent.com/kunchenguid/no-mistakes/main/docs/install.sh",
-      "shell": "sh",
       "args": []
     },
     {

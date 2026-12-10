@@ -68,8 +68,7 @@ bootstrap checkout is optional. Keep `cachyos-settings` for capture and restore.
 - SDDM `star-rail`, including QML and its video background; required Qt packages.
 - Plymouth splash selection and integration with the target's mkinitcpio setup.
 - Manually installed fonts, icons, launchers, MIME settings, dconf, and user groups/shell.
-- Captured enabled system/user services, sockets, paths and timers. camp-fi and
-  no-mistakes are started after dependencies are installed; other enabled system units
+- Captured enabled system/user services, sockets, paths and timers. camp-fi is started after dependencies are installed; other enabled system units
   take effect on reboot. The Hermes gateway remains disabled.
 - Device-specific workarounds are conditional on the captured hardware profile.
 

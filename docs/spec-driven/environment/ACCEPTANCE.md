@@ -13,7 +13,7 @@ Approval: Approved by user on 2026-10-16; GRUB appearance excluded.
 | AC-006 | FR-008 | A failed required phase yields a nonzero result and identifies the failed step; optional skips are visible. | Failure-path evidence. |
 | AC-007 | FR-007 | Capture records subsequent package/configuration changes without silently staging unrelated home files. | Before/after capture comparison. |
 | AC-008 | FR-009 | Bootstrap fetches SDK tooling/components, includes API targets 35 and 36, resolves current stable build tools/NDK/CMake, and reports installed IDs; no model weights are downloaded. | SDK inventory and bootstrap execution log. |
-| AC-009 | FR-010 | camp-fi and no-mistakes are restored with dependencies and enabled; required missing configuration is reported. | Dependency inventory, enabled-state evidence, and service results on the target. |
+| AC-009 | FR-010 | camp-fi is restored with its dependencies and enabled; required missing configuration is reported. | Dependency inventory, enabled-state evidence, and service results on the target. |
 | AC-010 | FR-001, FR-005 | Wrong username, home, distribution, architecture, or root execution is rejected before installation/configuration mutation. | Preflight failure-path evidence. |
 | AC-011 | FR-005, FR-008 | Concurrent writers are rejected; interrupted installation can be retried and deployment journal identifies preserved destination versions. | Isolated failure/retry/concurrency evidence. |
 | AC-012 | FR-006, FR-011 | Private-overlay authentication failure is explicit; credentials and private state do not enter either repository, public history, or logs. | Allowlist review, secret scan, and isolated authentication-failure evidence. |

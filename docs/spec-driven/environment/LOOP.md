@@ -19,7 +19,7 @@ Last updated: 2026-10-16
 - Findings: Existing desktop snapshot is stale; current desktop uses Lua/TOML; custom tools and hardcoded paths need explicit recipes; shell-startup deletion must be removed from the proposed captured template.
 - Judgment: Pending.
 - Unresolved risk: Package availability can change; copying package names and dotfiles alone does not establish reproducibility.
-- Latest decisions: private settings exclude credentials; enable camp-fi and no-mistakes after restoring dependencies; fetch Android SDK components; exclude model downloads.
+- Latest decisions: private settings exclude credentials; enable camp-fi after restoring dependencies; fetch Android SDK components; exclude model downloads.
 - Additional evidence: sdkmanager installed-component inventory; camp-fi Git origin and service interpreter path; effective Noctalia settings override file.
 - Next state: awaiting-spec-approval.
 

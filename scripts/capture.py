@@ -525,7 +525,6 @@ class Capture:
             if source.name in EXCLUDED_BIN or ".old" in source.name:
                 continue
             self.add(source, "home", str(source.relative_to(HOME)))
-        # no-mistakes has a maintained installer; don't retain its daemon/database.
         # Required symlink target for locally built tools is captured by add().
         groups = sorted(g.gr_name for g in grp.getgrall() if "ashin" in g.gr_mem)
         hardware = {}

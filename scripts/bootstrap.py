@@ -656,9 +656,8 @@ class Bootstrap:
         for unit in units.get("disabled_user", []):
             run(["systemctl", "--user", "disable", unit])
         # Never restart the greeter or networking during bootstrap.
-        for unit in ["camp-fi.service", "no-mistakes-daemon-786ed5c5.service"]:
-            run(["systemctl", "--user", "start", unit])
-            run(["systemctl", "--user", "is-active", "--quiet", unit])
+        run(["systemctl", "--user", "start", "camp-fi.service"])
+        run(["systemctl", "--user", "is-active", "--quiet", "camp-fi.service"])
         run(["systemctl", "--user", "enable", "--now", schedule.TIMER])
         self.report["enabled_units"] = units
 
